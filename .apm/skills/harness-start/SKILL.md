@@ -88,3 +88,4 @@ If building shows the specification was wrong, change the specification first an
 Run the `harness-run` skill. When there is a specification, pass it to the plan with `--behavior-source docs/specs/<short-name>.md`: it is what the reviewers judge the change against.
 
 When the review passes and the change is going to be merged or deployed, continue with the `harness-ship` skill.
+<!-- 0.2.0 -->
